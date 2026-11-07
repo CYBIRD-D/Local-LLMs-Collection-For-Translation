@@ -12,7 +12,7 @@ For more background, see [Models & Performance](https://github.com/CYBIRD-D/How-
 
 - [What is this?](#what-is-this)
 - [How to Choose a Model](#how-to-choose-a-model)
-- [Legend](#legend)
+- [Term](#term)
 - [Essential Reading](#essential-reading)
 - [Model Families](#model-families)
 - [How to Read Model Names](#how-to-read-model-names)
@@ -59,7 +59,11 @@ A simple selection path:
 | 12B-14B | Vram≈12G~16G | Larger local models around 14B± |
 | **MoE models** | Vram≈8G~16G | offload to cpu/ram |
 
-## Legend
+<details> <summary> 
+
+## Term 
+  
+</summary>
 
 | Term / Symbol | Meaning |
 |---|---|
@@ -79,6 +83,9 @@ A simple selection path:
 | SEA | Southeast Asian languages |
 | ne | Nepali |
 | **Abliterated / uncensored / heretic / amoral / evil / ara** | Safety-reduced fine-tune styles. Use with caution and test output quality yourself. |
+
+</details>
+
 
 ## Essential Reading
 
