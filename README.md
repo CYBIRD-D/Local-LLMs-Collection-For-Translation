@@ -2,9 +2,10 @@
 
 > Last updated: **2026-12-02**
 
+
 A curated list of small local and open-weight LLMs, plus selected larger MoE models, that may be useful for translation tasks.
 
-Translation quality depends on the language pair, model size, fine-tuning data, quantization, prompt style, and the type of content being translated. The models listed here may or may not meet your expectations in every use case.
+> Translation quality depends on the language pair, model size, fine-tuning data, quantization, prompt style, and the type of content being translated. The models listed here may or may not meet your expectations in every use case.
 
 For more background, see [Models & Performance](https://github.com/CYBIRD-D/How-to-Choose-your-LLM-Model-for-translation/blob/main/FAQ_EN.md#models--performance).
 
@@ -28,16 +29,16 @@ For more background, see [Models & Performance](https://github.com/CYBIRD-D/How-
 
 ## What is this?
 
-This README is a compact collection of small and mid-sized local LLMs that can be used for translation.
+This is a compact collection of small and mid-sized local LLMs that can be used for translation.
 
 The list focuses on:
 
-- mostly models in the 1B–14B range, with selected larger MoE models;
+- mostly models in the `1B–14B range`, with selected `larger MoE models`;
 - models that are practical for local deployment;
 - models with GGUF availability when possible;
 - models with community attention, downloads, likes, language-specific fine-tuning, or reported translation usefulness.
 
-The list is not a benchmark. It is a navigation page for finding models worth testing.
+The list is **not** a benchmark. It is a navigation page for finding models worth testing.
 
 ## How to Choose a Model
 
@@ -99,7 +100,6 @@ Read these first if you are new to local LLMs:
 - [FAQ - Frequently Asked Questions](https://github.com/CYBIRD-D/How-to-Choose-your-LLM-Model-for-translation/blob/main/FAQ_EN.md)
 - [**★Free LLM API Providers**](https://github.com/CYBIRD-D/FREE-LLM-API-Provider)
 
-[Heretic Grimoire](https://huggingface.co/spaces/heretic-org/Heretic-Grimoire) Search, filter, collect, and download reproducibility records from public Heretic model archives
 
 ## Model Families
 
@@ -134,6 +134,7 @@ This model name is hypothetical and only used for illustration.
 
 - **Qwen3**: base model family.
 - **8B**: parameter count. Common sizes include 4B, 8B, 14B, 30B, 70B, and larger.
+  - 30B-A3B: 30B total parameter, 3B active parameter 
 - **Thinking**: indicates a thinking-mode model. Not all thinking models are explicitly labeled.
 - **2507**: time tag, usually meaning 2025/07 or a similar release/update marker.
 - **abliterated**: a safety-reduced fine-tune style. Similar terms include **uncensored**, **NSFW**, **heretic**, **amoral**, and **evil**.
@@ -147,7 +148,7 @@ For VRAM and parameter-size guidance, see the [LLM VRAM usage lists](https://git
 >
 > 1. Quantizations from **`Q5_K`** and above usually have no noticeable quality loss in many practical cases.
 > 2. Larger model size × better data × more compute usually means better performance, but language-specific fine-tuning can change the result.
->    - Example: Qwen3-4B < Qwen3-8B < Qwen3-14B < Qwen3-32B.
+>    - Example: Qwen3-4B < Qwen3-8B < Qwen3-14B < Qwen3-30B-A3B < Qwen3-32B.
 > 3. Translation quality also depends on the quality and amount of training data for the target language pair.
 
 **Download the GGUF file** unless you are not using a llama.cpp-based backend, such as LM Studio, Ollama, Kobold, or similar tools.
@@ -261,7 +262,7 @@ New LLMs at this size usually provide decent translation quality.
 > By offload layers to ram you can run a **30B llm** (moe strucuture) at an usable speed with only **8G Vram(32G ram+)**
 >
 > You may need at least a **`4060laptop(mobile) 8G Vram`**+ **`32GB RAM`** or more.
-> - RTX 4060 Laptop ≤ RTX 4070 Laptop ≤ RTX 5060 Laptop ≤ RTX 3060 Desktop 12GB
+> - 4060 Laptop ≤ 4070 Laptop ≈ 4060 Destop < RTX 5060 Laptop ≤ RTX 3060 Desktop 12GB
 >
 > Depends on your token speed/gpu, 4bit(q4km)-5bit(q5km) usually have a balance between speed and perforance
 
