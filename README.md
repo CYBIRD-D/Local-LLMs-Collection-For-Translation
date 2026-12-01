@@ -270,12 +270,12 @@ New LLMs at this size usually provide decent translation quality.
 |---|---:|---:|---:|---:|
 | LiquidAI/LFM2.5-24B-A2B (24B total / 2.45B active; reasoning model) | General multilingual (16 languages) | LFM2.5 | [GGUF](https://huggingface.co/LiquidAI/LFM2.5-24B-A2B-GGUF) | [Original](https://huggingface.co/LiquidAI/LFM2.5-24B-A2B) |
 | IndexTeam/Index-Translate-35B-A3B-preview (35B total / ~3B active) | General multilingual (150 languages; translation-specialized) | Qwen3.5 MoE | [GGUF](https://huggingface.co/IndexTeam/Index-Translate-35B-A3B-preview-GGUF) | [Original](https://huggingface.co/IndexTeam/Index-Translate-35B-A3B-preview) |
-| tencent/Hy-MT2-30B-A3B (30B total / 3B active; translation-specialized) | General multilingual (38 languages) | Hy-MT2 MoE | [Official GGUF](https://huggingface.co/tencent/Hy-MT2-30B-A3B-GGUF) | [Original](https://huggingface.co/tencent/Hy-MT2-30B-A3B) |
-| tencent/Hy-MT3-30B-A3B (30B total / 3B active; translation-specialized) | General multilingual (102 languages) | Hy-MT3 MoE | [GGUF](https://huggingface.co/tencent/Hy-MT3-30B-A3B-GGUF) | [Original](https://huggingface.co/tencent/Hy-MT3-30B-A3B) |
+| **tencent/Hy-MT2-30B-A3B (30B total / 3B active; translation-specialized)** | General multilingual (38 languages) | Hy-MT2 MoE | [Official GGUF](https://huggingface.co/tencent/Hy-MT2-30B-A3B-GGUF) | [Original](https://huggingface.co/tencent/Hy-MT2-30B-A3B) |
+| **tencent/Hy-MT3-30B-A3B (30B total / 3B active; translation-specialized)** | General multilingual (102 languages) | Hy-MT3 MoE | [GGUF](https://huggingface.co/tencent/Hy-MT3-30B-A3B-GGUF) | [Original](https://huggingface.co/tencent/Hy-MT3-30B-A3B) |
 | **★SC117/Qwen3.6-35B-A3B-uncensored-heretic-Native-MTP-Preserved-APEX** | General | Qwen3.6 | [GGUF](https://huggingface.co/SC117/Qwen3.6-35B-A3B-uncensored-heretic-Native-MTP-Preserved-APEX-GGUF) | [Same](https://huggingface.co/SC117/Qwen3.6-35B-A3B-uncensored-heretic-Native-MTP-Preserved-APEX-GGUF) |
 | **★llmfan46/Qwen3.6-35B-A3B-uncensored-heretic-Native-MTP-Preserved** | General | Qwen3.6 | [GGUF](llmfan46/Qwen3.6-35B-A3B-uncensored-heretic-Native-MTP-Preserved-GGUF) | [Original](https://huggingface.co/llmfan46/Qwen3.6-35B-A3B-uncensored-heretic-Native-MTP-Preserved) |
 | **★SC117/gemma-4-26B-A4B-it-qat-heretic** | General | Gemma4 | [GGUF](https://huggingface.co/SC117/gemma-4-26B-A4B-it-qat-heretic-GGUF) | [Same](https://huggingface.co/SC117/gemma-4-26B-A4B-it-qat-heretic-GGUF) |
-| **★HauhauCS/Gemma4-26B-A4B-QAT-Uncensored-HauhauCS-Balanced-MTP** | General | Gemma4 | [GGUF](https://huggingface.co/HauhauCS/Gemma4-26B-A4B-QAT-Uncensored-HauhauCS-Balanced-MTP) | [Same](https://huggingface.co/HauhauCS/Gemma4-26B-A4B-QAT-Uncensored-HauhauCS-Balanced-MTP) |
+| **HauhauCS/Gemma4-26B-A4B-QAT-Uncensored-HauhauCS-Balanced-MTP** | General | Gemma4 | [GGUF](https://huggingface.co/HauhauCS/Gemma4-26B-A4B-QAT-Uncensored-HauhauCS-Balanced-MTP) | [Same](https://huggingface.co/HauhauCS/Gemma4-26B-A4B-QAT-Uncensored-HauhauCS-Balanced-MTP) |
 
 ## Language Index
 
