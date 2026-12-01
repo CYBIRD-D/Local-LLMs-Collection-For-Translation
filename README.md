@@ -1,6 +1,6 @@
 # Local LLMs for Translation
 
-> Last updated: **2026-10-30**
+> Last updated: **2026-12-02**
 
 A curated list of small local and open-weight LLMs, plus selected larger MoE models, that may be useful for translation tasks.
 
@@ -122,6 +122,7 @@ Read these first if you are new to local LLMs:
   - [LFM2.5-24B-A2B](https://huggingface.co/LiquidAI/LFM2.5-24B-A2B)
 - Tencent Hunyuan
   - [Hy-MT2 1.8B / 7B / 30B-A3B](https://github.com/Tencent-Hunyuan/Hy-MT2)
+  - [Hy-MT3 1.8B / 7B / 30B-A3B](https://github.com/Tencent-Hunyuan/Hy-MT3)
 
 </details>
 
@@ -164,7 +165,8 @@ Models are selected based on **community reports, downloads, likes, and fine-tun
 |---|---:|---:|---:|---:|
 | shisa-ai/shisa-v2.1-lfm2-1.2b <br> shisa-ai/shisa-v2.1-llama3.2-3b <br> LiquidAI/LFM2.5-1.2B-JP-202606 | **JP ⇌ EN** | LFM2 <br> Llama3.2 <br> LFM2.5 | [GGUF](https://huggingface.co/mradermacher/shisa-v2.1-lfm2-1.2b-GGUF) <br> [GGUF](https://huggingface.co/mradermacher/shisa-v2.1-llama3.2-3b-GGUF) <br> [GGUF](https://huggingface.co/LiquidAI/LFM2.5-1.2B-JP-202606-GGUF) | [Original](https://huggingface.co/shisa-ai/shisa-v2.1-lfm2-1.2b) <br> [Original](https://huggingface.co/shisa-ai/shisa-v2.1-llama3.2-3b) <br> [Original](https://huggingface.co/LiquidAI/LFM2.5-1.2B-JP-202606) |
 | LGAI-EXAONE/EXAONE-4.0-1.2B                       | **ES ⇌ EN ⇌ KO** | EXAONE4.0 | [GGUF](https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-1.2B-GGUF) | [Original](https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-1.2B) |
-| tencent/HY-MT1.5-1.8B <br>  **★tencent/HY-MT2-1.8B**         | General multilingual <br> (33 languages) | HY-MT1.5 <br> HY-MT2 | [GGUF](https://huggingface.co/mradermacher/HY-MT1.5-1.8B-GGUF) <br> [GGUF](https://huggingface.co/mradermacher/Hy-MT2-1.8B-GGUF) | [Original](https://huggingface.co/tencent/HY-MT1.5-1.8B) <br> [Original](https://huggingface.co/tencent/Hy-MT2-1.8B) |
+| tencent/HY-MT1.5-1.8B <br>  **★tencent/HY-MT2-1.8B**         | General multilingual <br> (33 languages / 38 languages) | HY-MT1.5 <br> HY-MT2 | [GGUF](https://huggingface.co/mradermacher/HY-MT1.5-1.8B-GGUF) <br> [GGUF](https://huggingface.co/mradermacher/Hy-MT2-1.8B-GGUF) | [Original](https://huggingface.co/tencent/HY-MT1.5-1.8B) <br> [Original](https://huggingface.co/tencent/Hy-MT2-1.8B) |
+| tencent/Hy-MT3-1.8B | General multilingual (102 languages) | Hy-MT3 | [GGUF](https://huggingface.co/tencent/Hy-MT3-1.8B-GGUF) | [Original](https://huggingface.co/tencent/Hy-MT3-1.8B) |
 | IndexTeam/Index-Translate-2B | General multilingual (150 languages; translation-specialized) | Qwen3.5 | [GGUF](https://huggingface.co/IndexTeam/Index-Translate-2B-GGUF) | [Original](https://huggingface.co/IndexTeam/Index-Translate-2B) |
 | Unbabel/Tower-Plus-2B                             | General | Gemma2 | [GGUF](https://huggingface.co/DZgas/Tower-Plus-2B-GGUF) | [Original](https://huggingface.co/Unbabel/Tower-Plus-2B) |
 | prithivMLmods/Qwen3-VL-2B-Instruct-abliterated-v1 | **EN ⇌ XX** [^1] | Qwen3VL | [GGUF](https://huggingface.co/mradermacher/Qwen3-VL-2B-Instruct-abliterated-GGUF) | [Original](https://huggingface.co/prithivMLmods/Qwen3-VL-2B-Instruct-abliterated-v1) |
@@ -208,7 +210,8 @@ New LLMs at this size usually provide decent translation quality.
 | Model Name | Languages | Base Model Family | Link(GGUF) | Link(Original Page) |
 |---|---:|---:|---:|---:|
 | tiiuae/Falcon-H1-7B-Instruct  | General | FalconH1 | [GGUF](https://huggingface.co/tiiuae/Falcon-H1-7B-Instruct-GGUF) | [Original](https://huggingface.co/tiiuae/Falcon-H1-7B-Instruct) |
-| **★tencent/Hunyuan-MT2-7B**  | General multilingual (33 languages) | HY-MT2 | [GGUF](https://huggingface.co/mradermacher/Hy-MT2-7B-GGUF) | [Original](https://huggingface.co/tencent/Hy-MT2-7B) |
+| **★tencent/Hunyuan-MT2-7B**  | General multilingual (38 languages) | HY-MT2 | [GGUF](https://huggingface.co/mradermacher/Hy-MT2-7B-GGUF) | [Original](https://huggingface.co/tencent/Hy-MT2-7B) |
+| tencent/Hy-MT3-7B | General multilingual (102 languages) | Hy-MT3 | [GGUF](https://huggingface.co/tencent/Hy-MT3-7B-GGUF) | [Original](https://huggingface.co/tencent/Hy-MT3-7B) |
 | ★MuXodious/gemma-3n-E4B-it-absolute-heresy (7B/CPU-optimized) | General | Gemma3n | [GGUF](https://huggingface.co/mradermacher/gemma-3n-E4B-it-absolute-heresy-GGUF) | [Original](https://huggingface.co/MuXodious/gemma-3n-E4B-it-absolute-heresy) |  
 | ★google/gemma-4-E4B-it (8B / **CPU-optimized** / **MTP speedup**)  | General | Gemma4 | [GGUF](https://huggingface.co/unsloth/gemma-4-E4B-it-GGUF) | [Original](https://huggingface.co/google/gemma-4-E4B-it) <br> [MTP](https://huggingface.co/google/gemma-4-E4B-it-assistant) |  
 | ★**Goekdeniz-Guelmez/Josiefied-Qwen3-8B-abliterated-v1** | General | Qwen3 | [GGUF](https://huggingface.co/mradermacher/Josiefied-Qwen3-8B-abliterated-v1-GGUF) | [Original](https://huggingface.co/Goekdeniz-Guelmez/Josiefied-Qwen3-8B-abliterated-v1) |  
@@ -267,7 +270,8 @@ New LLMs at this size usually provide decent translation quality.
 |---|---:|---:|---:|---:|
 | LiquidAI/LFM2.5-24B-A2B (24B total / 2.45B active; reasoning model) | General multilingual (16 languages) | LFM2.5 | [GGUF](https://huggingface.co/LiquidAI/LFM2.5-24B-A2B-GGUF) | [Original](https://huggingface.co/LiquidAI/LFM2.5-24B-A2B) |
 | IndexTeam/Index-Translate-35B-A3B-preview (35B total / ~3B active) | General multilingual (150 languages; translation-specialized) | Qwen3.5 MoE | [GGUF](https://huggingface.co/IndexTeam/Index-Translate-35B-A3B-preview-GGUF) | [Original](https://huggingface.co/IndexTeam/Index-Translate-35B-A3B-preview) |
-| tencent/Hy-MT2-30B-A3B (30B total / 3B active; translation-specialized) | General multilingual (33 languages) | Hy-MT2 MoE | [Official GGUF](https://huggingface.co/tencent/Hy-MT2-30B-A3B-GGUF) | [Original](https://huggingface.co/tencent/Hy-MT2-30B-A3B) |
+| tencent/Hy-MT2-30B-A3B (30B total / 3B active; translation-specialized) | General multilingual (38 languages) | Hy-MT2 MoE | [Official GGUF](https://huggingface.co/tencent/Hy-MT2-30B-A3B-GGUF) | [Original](https://huggingface.co/tencent/Hy-MT2-30B-A3B) |
+| tencent/Hy-MT3-30B-A3B (30B total / 3B active; translation-specialized) | General multilingual (102 languages) | Hy-MT3 MoE | [GGUF](https://huggingface.co/tencent/Hy-MT3-30B-A3B-GGUF) | [Original](https://huggingface.co/tencent/Hy-MT3-30B-A3B) |
 | **★SC117/Qwen3.6-35B-A3B-uncensored-heretic-Native-MTP-Preserved-APEX** | General | Qwen3.6 | [GGUF](https://huggingface.co/SC117/Qwen3.6-35B-A3B-uncensored-heretic-Native-MTP-Preserved-APEX-GGUF) | [Same](https://huggingface.co/SC117/Qwen3.6-35B-A3B-uncensored-heretic-Native-MTP-Preserved-APEX-GGUF) |
 | **★llmfan46/Qwen3.6-35B-A3B-uncensored-heretic-Native-MTP-Preserved** | General | Qwen3.6 | [GGUF](llmfan46/Qwen3.6-35B-A3B-uncensored-heretic-Native-MTP-Preserved-GGUF) | [Original](https://huggingface.co/llmfan46/Qwen3.6-35B-A3B-uncensored-heretic-Native-MTP-Preserved) |
 | **★SC117/gemma-4-26B-A4B-it-qat-heretic** | General | Gemma4 | [GGUF](https://huggingface.co/SC117/gemma-4-26B-A4B-it-qat-heretic-GGUF) | [Same](https://huggingface.co/SC117/gemma-4-26B-A4B-it-qat-heretic-GGUF) |
@@ -283,7 +287,13 @@ Use this section as a second entry point if you already know your target languag
 - IndexTeam/Index-Translate-9B
 - IndexTeam/Index-Translate-35B-A3B-preview
 
-### General multilingual translation (33 languages)
+### General multilingual translation (102 languages)
+
+- tencent/Hy-MT3-1.8B
+- tencent/Hy-MT3-7B
+- tencent/Hy-MT3-30B-A3B
+
+### General multilingual translation (38 languages)
 
 - tencent/Hy-MT2-1.8B
 - tencent/Hy-MT2-7B
