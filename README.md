@@ -1,5 +1,7 @@
 # Local LLMs for Translation
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
+
 > Last updated: **2026-12-07**
 
 
@@ -389,3 +391,5 @@ This list is not a formal benchmark. Model quality changes with prompts, samplin
 [^5]: Including `Basque, Galician, Catalan, Spanish, English` and more
 [^6]: Gemma3n series (E2B/E4B) is optimized for CPU performance. Check [Gemma3n](https://ai.google.dev/gemma/docs/gemma-3n#parameters) for more details.
 [^7]: 31 Ugandan languages `Acoli Adhola Alur Bari Chiga Gwere Kumam Karamojong Kakwa Kinyarwanda Konzo Kupsabiny Lango (Uganda) Lugbara Saamia Aringa Ganda Ma'di Masaaba Nyole Nyankole Nyoro Pokangá Gungu Ruuli Amba (Uganda); Swahili (macrolanguage); Teso Talinga-Bwisi Tooro Soga` + English
+
+Original work by CYBIRD-D is licensed under [MITNC-1.0](./LICENSE). Third-party materials retain their original terms.
